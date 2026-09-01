@@ -27,6 +27,16 @@ models:
     requests_per_minute: 250
     concurrent_requests: 25
 
+graph_rag:
+  # The maximum number of communities to summarize for each graph.
+  max_communities_per_graph: 50
+
+  # The maximum number of text units to summarize for each community.
+  max_text_units_per_community: 100
+
+  # The maximum number of claims to extract for each text unit.
+  max_claims_per_text_unit: 10
+
 vector_store:
   default_vector_store:
     type: "lancedb"
